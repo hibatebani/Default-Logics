@@ -1,0 +1,857 @@
+[
+  {
+    "id": 1,
+    "created": "2026-11-26T00:00:00",
+    "modified": "2026-11-26T00:00:00",
+    "W": [
+      "bird"
+    ],
+    "D": [
+      {
+        "pre": "bird",
+        "just": [
+          "flies"
+        ],
+        "cons": "flies"
+      }
+    ],
+    "extensions": [
+      {
+        "generating": [
+          0
+        ],
+        "formulas": [
+          "bird",
+          "flies"
+        ],
+        "consistent": true
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "created": "2026-11-26T00:00:00",
+    "modified": "2026-11-26T00:00:00",
+    "W": [
+      "bird",
+      "penguin",
+      "penguin -> ~flies"
+    ],
+    "D": [
+      {
+        "pre": "bird",
+        "just": [
+          "flies"
+        ],
+        "cons": "flies"
+      }
+    ],
+    "extensions": [
+      {
+        "generating": [],
+        "formulas": [
+          "bird",
+          "penguin",
+          "penguin -> ~flies"
+        ],
+        "consistent": true
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "created": "2026-11-26T00:00:00",
+    "modified": "2026-11-26T00:00:00",
+    "W": [
+      "bird",
+      "penguin"
+    ],
+    "D": [
+      {
+        "pre": "bird",
+        "just": [
+          "flies"
+        ],
+        "cons": "flies"
+      }
+    ],
+    "extensions": [
+      {
+        "generating": [
+          0
+        ],
+        "formulas": [
+          "bird",
+          "penguin",
+          "flies"
+        ],
+        "consistent": true
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "created": "2026-11-26T00:00:00",
+    "modified": "2026-11-26T00:00:00",
+    "W": [
+      "bird"
+    ],
+    "D": [
+      {
+        "pre": "bird",
+        "just": [
+          "flies & ~penguin"
+        ],
+        "cons": "flies"
+      }
+    ],
+    "extensions": [
+      {
+        "generating": [
+          0
+        ],
+        "formulas": [
+          "bird",
+          "flies"
+        ],
+        "consistent": true
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "created": "2026-11-26T00:00:00",
+    "modified": "2026-11-26T00:00:00",
+    "W": [
+      "bird",
+      "penguin"
+    ],
+    "D": [
+      {
+        "pre": "bird",
+        "just": [
+          "flies & ~penguin"
+        ],
+        "cons": "flies"
+      }
+    ],
+    "extensions": [
+      {
+        "generating": [],
+        "formulas": [
+          "bird",
+          "penguin"
+        ],
+        "consistent": true
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "created": "2026-11-26T00:00:00",
+    "modified": "2026-11-26T00:00:00",
+    "W": [
+      "A"
+    ],
+    "D": [
+      {
+        "pre": "A",
+        "just": [
+          "B"
+        ],
+        "cons": "C"
+      },
+      {
+        "pre": "A",
+        "just": [
+          "~C"
+        ],
+        "cons": "~B"
+      }
+    ],
+    "extensions": [
+      {
+        "generating": [
+          0
+        ],
+        "formulas": [
+          "A",
+          "C"
+        ],
+        "consistent": true
+      },
+      {
+        "generating": [
+          1
+        ],
+        "formulas": [
+          "A",
+          "~B"
+        ],
+        "consistent": true
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "created": "2026-11-26T00:00:00",
+    "modified": "2026-11-26T00:00:00",
+    "W": [
+      "quaker",
+      "republican"
+    ],
+    "D": [
+      {
+        "pre": "quaker",
+        "just": [
+          "pacifist"
+        ],
+        "cons": "pacifist"
+      },
+      {
+        "pre": "republican",
+        "just": [
+          "~pacifist"
+        ],
+        "cons": "~pacifist"
+      }
+    ],
+    "extensions": [
+      {
+        "generating": [
+          0
+        ],
+        "formulas": [
+          "quaker",
+          "republican",
+          "pacifist"
+        ],
+        "consistent": true
+      },
+      {
+        "generating": [
+          1
+        ],
+        "formulas": [
+          "quaker",
+          "republican",
+          "~pacifist"
+        ],
+        "consistent": true
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "created": "2026-11-26T00:00:00",
+    "modified": "2026-11-26T00:00:00",
+    "W": [],
+    "D": [
+      {
+        "pre": "True",
+        "just": [
+          "A"
+        ],
+        "cons": "~A"
+      }
+    ],
+    "extensions": []
+  },
+  {
+    "id": 9,
+    "created": "2026-11-26T00:00:00",
+    "modified": "2026-11-26T00:00:00",
+    "W": [],
+    "D": [
+      {
+        "pre": "True",
+        "just": [
+          "A"
+        ],
+        "cons": "B"
+      },
+      {
+        "pre": "True",
+        "just": [
+          "C"
+        ],
+        "cons": "~A"
+      }
+    ],
+    "extensions": [
+      {
+        "generating": [
+          1
+        ],
+        "formulas": [
+          "~A"
+        ],
+        "consistent": true
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "created": "2026-11-26T00:00:00",
+    "modified": "2026-11-26T00:00:00",
+    "W": [
+      "quaker",
+      "republican",
+      "~pacifist"
+    ],
+    "D": [
+      {
+        "pre": "quaker",
+        "just": [
+          "pacifist"
+        ],
+        "cons": "pacifist"
+      },
+      {
+        "pre": "republican",
+        "just": [
+          "~pacifist"
+        ],
+        "cons": "~pacifist"
+      }
+    ],
+    "extensions": [
+      {
+        "generating": [
+          1
+        ],
+        "formulas": [
+          "quaker",
+          "republican",
+          "~pacifist",
+          "~pacifist"
+        ],
+        "consistent": true
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "created": "2026-11-26T00:00:00",
+    "modified": "2026-11-26T00:00:00",
+    "W": [
+      "penguin",
+      "penguin -> bird"
+    ],
+    "D": [
+      {
+        "pre": "bird",
+        "just": [
+          "flies & ~penguin"
+        ],
+        "cons": "flies"
+      },
+      {
+        "pre": "penguin",
+        "just": [
+          "~flies"
+        ],
+        "cons": "~flies"
+      }
+    ],
+    "extensions": [
+      {
+        "generating": [
+          1
+        ],
+        "formulas": [
+          "penguin",
+          "penguin -> bird",
+          "~flies"
+        ],
+        "consistent": true
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "created": "2026-11-26T00:00:00",
+    "modified": "2026-11-26T00:00:00",
+    "W": [
+      "a"
+    ],
+    "D": [
+      {
+        "pre": "a",
+        "just": [
+          "b"
+        ],
+        "cons": "b"
+      },
+      {
+        "pre": "b",
+        "just": [
+          "c"
+        ],
+        "cons": "c"
+      }
+    ],
+    "extensions": [
+      {
+        "generating": [
+          0,
+          1
+        ],
+        "formulas": [
+          "a",
+          "b",
+          "c"
+        ],
+        "consistent": true
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "created": "2026-11-26T00:00:00",
+    "modified": "2026-11-26T00:00:00",
+    "W": [],
+    "D": [
+      {
+        "pre": "a",
+        "just": [
+          "b"
+        ],
+        "cons": "b"
+      }
+    ],
+    "extensions": [
+      {
+        "generating": [],
+        "formulas": [],
+        "consistent": true
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "created": "2026-11-26T00:00:00",
+    "modified": "2026-11-26T00:00:00",
+    "W": [],
+    "D": [
+      {
+        "pre": "True",
+        "just": [
+          "A"
+        ],
+        "cons": "A"
+      },
+      {
+        "pre": "True",
+        "just": [
+          "B"
+        ],
+        "cons": "B"
+      }
+    ],
+    "extensions": [
+      {
+        "generating": [
+          0,
+          1
+        ],
+        "formulas": [
+          "A",
+          "B"
+        ],
+        "consistent": true
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "created": "2026-11-26T00:00:00",
+    "modified": "2026-11-26T00:00:00",
+    "W": [
+      "A"
+    ],
+    "D": [
+      {
+        "pre": "True",
+        "just": [
+          "~A"
+        ],
+        "cons": "B"
+      }
+    ],
+    "extensions": [
+      {
+        "generating": [],
+        "formulas": [
+          "A"
+        ],
+        "consistent": true
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "created": "2026-11-26T00:00:00",
+    "modified": "2026-11-26T00:00:00",
+    "W": [
+      "A | B"
+    ],
+    "D": [
+      {
+        "pre": "True",
+        "just": [
+          "~A"
+        ],
+        "cons": "~A"
+      },
+      {
+        "pre": "True",
+        "just": [
+          "~B"
+        ],
+        "cons": "~B"
+      }
+    ],
+    "extensions": [
+      {
+        "generating": [
+          0
+        ],
+        "formulas": [
+          "A | B",
+          "~A"
+        ],
+        "consistent": true
+      },
+      {
+        "generating": [
+          1
+        ],
+        "formulas": [
+          "A | B",
+          "~B"
+        ],
+        "consistent": true
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "created": "2026-11-26T00:00:00",
+    "modified": "2026-11-26T00:00:00",
+    "W": [],
+    "D": [
+      {
+        "pre": "True",
+        "just": [
+          "~strike"
+        ],
+        "cons": "on_time"
+      }
+    ],
+    "extensions": [
+      {
+        "generating": [
+          0
+        ],
+        "formulas": [
+          "on_time"
+        ],
+        "consistent": true
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "created": "2026-11-26T00:00:00",
+    "modified": "2026-11-26T00:00:00",
+    "W": [
+      "strike"
+    ],
+    "D": [
+      {
+        "pre": "True",
+        "just": [
+          "~strike"
+        ],
+        "cons": "on_time"
+      }
+    ],
+    "extensions": [
+      {
+        "generating": [],
+        "formulas": [
+          "strike"
+        ],
+        "consistent": true
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "created": "2026-11-26T00:00:00",
+    "modified": "2026-11-26T00:00:00",
+    "W": [
+      "prepares"
+    ],
+    "D": [
+      {
+        "pre": "prepares",
+        "just": [
+          "~ill"
+        ],
+        "cons": "passes"
+      }
+    ],
+    "extensions": [
+      {
+        "generating": [
+          0
+        ],
+        "formulas": [
+          "prepares",
+          "passes"
+        ],
+        "consistent": true
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "created": "2026-11-26T00:00:00",
+    "modified": "2026-11-26T00:00:00",
+    "W": [
+      "prepares",
+      "ill"
+    ],
+    "D": [
+      {
+        "pre": "prepares",
+        "just": [
+          "~ill"
+        ],
+        "cons": "passes"
+      }
+    ],
+    "extensions": [
+      {
+        "generating": [],
+        "formulas": [
+          "prepares",
+          "ill"
+        ],
+        "consistent": true
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "created": "2026-11-26T00:00:00",
+    "modified": "2026-11-26T00:00:00",
+    "W": [],
+    "D": [
+      {
+        "pre": "True",
+        "just": [
+          "innocent"
+        ],
+        "cons": "innocent"
+      }
+    ],
+    "extensions": [
+      {
+        "generating": [
+          0
+        ],
+        "formulas": [
+          "innocent"
+        ],
+        "consistent": true
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "created": "2026-11-26T00:00:00",
+    "modified": "2026-11-26T00:00:00",
+    "W": [
+      "guilty",
+      "guilty -> ~innocent"
+    ],
+    "D": [
+      {
+        "pre": "True",
+        "just": [
+          "innocent"
+        ],
+        "cons": "innocent"
+      }
+    ],
+    "extensions": [
+      {
+        "generating": [],
+        "formulas": [
+          "guilty",
+          "guilty -> ~innocent"
+        ],
+        "consistent": true
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "created": "2026-11-26T00:00:00",
+    "modified": "2026-11-26T00:00:00",
+    "W": [],
+    "D": [
+      {
+        "pre": "True",
+        "just": [
+          "~direct_flight"
+        ],
+        "cons": "~direct_flight"
+      }
+    ],
+    "extensions": [
+      {
+        "generating": [
+          0
+        ],
+        "formulas": [
+          "~direct_flight"
+        ],
+        "consistent": true
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "created": "2026-11-26T23:11:52",
+    "modified": "2026-11-26T23:11:52",
+    "W": [
+      "oiseau"
+    ],
+    "D": [
+      {
+        "pre": "oiseau",
+        "just": [
+          "vole"
+        ],
+        "cons": "vole"
+      }
+    ],
+    "extensions": [
+      {
+        "generating": [
+          0
+        ],
+        "formulas": [
+          "oiseau",
+          "vole"
+        ],
+        "consistent": true
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "created": "2026-11-26T23:56:30",
+    "modified": "2026-11-26T23:56:30",
+    "W": [
+      "~A"
+    ],
+    "D": [
+      {
+        "pre": "A",
+        "just": [
+          "B"
+        ],
+        "cons": "C"
+      },
+      {
+        "pre": "A",
+        "just": [
+          "~C"
+        ],
+        "cons": "D"
+      }
+    ],
+    "extensions": [
+      {
+        "generating": [],
+        "formulas": [
+          "~A"
+        ],
+        "consistent": true
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "created": "2026-11-29T22:31:14",
+    "modified": "2026-11-29T22:31:14",
+    "W": [
+      "~(p&q)",
+      "~(p&r)",
+      "~(q&r)"
+    ],
+    "D": [
+      {
+        "pre": "T",
+        "just": [
+          "p"
+        ],
+        "cons": "p"
+      },
+      {
+        "pre": "T",
+        "just": [
+          "q"
+        ],
+        "cons": "q"
+      },
+      {
+        "pre": "T",
+        "just": [
+          "r"
+        ],
+        "cons": "r"
+      }
+    ],
+    "extensions": [
+      {
+        "generating": [
+          0
+        ],
+        "formulas": [
+          "p",
+          "¬q",
+          "¬r"
+        ],
+        "consistent": true
+      },
+      {
+        "generating": [
+          1
+        ],
+        "formulas": [
+          "¬p",
+          "q",
+          "¬r"
+        ],
+        "consistent": true
+      },
+      {
+        "generating": [
+          2
+        ],
+        "formulas": [
+          "¬p",
+          "¬q",
+          "r"
+        ],
+        "consistent": true
+      }
+    ]
+  }
+]
